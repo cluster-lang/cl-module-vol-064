@@ -1,0 +1,10 @@
+// cl-spatial-morton-zorder-stage-6485: Test Suite
+import "../smz_6485.zk"
+
+fn test_run():
+    res := morton_hash_6485(1, 2, 3)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-spatial-morton-zorder-stage-6485!")

@@ -1,0 +1,10 @@
+// cl-spatial-morton-zorder-stage-8541: Test Suite
+import "../smz_8541.zk"
+
+fn test_run():
+    res := morton_hash_8541(1, 2, 3)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-spatial-morton-zorder-stage-8541!")

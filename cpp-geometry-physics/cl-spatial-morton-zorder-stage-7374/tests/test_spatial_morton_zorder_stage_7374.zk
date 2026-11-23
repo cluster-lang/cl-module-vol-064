@@ -1,0 +1,10 @@
+// cl-spatial-morton-zorder-stage-7374: Test Suite
+import "../smz_7374.zk"
+
+fn test_run():
+    res := morton_hash_7374(1, 2, 3)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-spatial-morton-zorder-stage-7374!")
